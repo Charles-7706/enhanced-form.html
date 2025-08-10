@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop Checkout</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    header, footer { background: #f4f4f4; padding: 10px; text-align: center; }
+    table, th, td { border: 1px solid #ccc; border-collapse: collapse; padding: 8px; }
+    form { padding: 20px; background: #fafafa; border: 1px solid #ddd; }
+    label { display: block; margin-top: 10px; }
+</style>
+</head>
+<body>
+<header>
+    <h1>Online Store Checkout</h1>
+</header>
+
+<main>
+<section>
+    <h2>Items in Cart</h2>
+    <table>
+        <tr><th>Product</th><th>Quantity</th><th>Price</th></tr>
+        <tr><td>Wireless Mouse</td><td>1</td><td>$20</td></tr>
+        <tr><td>Keyboard</td><td>1</td><td>$35</td></tr>
+        <tr><td colspan="2">Total</td><td>$55</td></tr>
+    </table>
+</section>
+
+<section>
+    <h2>Billing & Shipping Info</h2>
+    <form action="#" method="post">
+        <label>Full Name: <input type="text" name="name" required autocomplete="name"></label>
+        <label>Email: <input type="email" name="email" required autocomplete="email"></label>
+        <label>Address: <input type="text" name="address" placeholder="Street, City" required></label>
+        <label>Zip Code: <input type="text" pattern="[0-9]{5}" name="zip" required></label>
+        <label>Card Number: <input type="text" pattern="[0-9]{16}" placeholder="16-digit number" required></label>
+        <label>Expiry Date: <input type="month" name="expiry" required></label>
+        <label>CVV: <input type="password" pattern="[0-9]{3}" required></label>
+        <button type="submit">Place Order</button>
+    </form>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Online Store</p>
+</footer>
+</body>
+</html>
